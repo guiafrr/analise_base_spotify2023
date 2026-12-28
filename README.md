@@ -1,5 +1,5 @@
 # Análise do Spotify top hits 2023
-> O projeto consiste na analise da base de dados pública do kaggle. 
+> O projeto consiste na analise da base de dados pública 948 hits do Spotify 2023 no Kaggle do kaggle. 
 ## Gráficos
 
 > Os gráficos foram feitos no Plotly e não aparecem no GitHub. Por isso, coloquei os prints abaixo.
