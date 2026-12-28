@@ -4,9 +4,9 @@
 
 > Os gráficos foram feitos no Plotly e não aparecem no GitHub. Por isso, coloquei os prints abaixo.
 
-**Gráfico 1 (célula 4):** [Queda dos streams dos últimos 5 anos, gerando queda de 92% de streams.]
+**Gráfico 1 (célula 4):** [Queda de 92% dos streams nos últimos 5 anos.]
 
-<img width="1724" height="525" alt="graflinha" src="https://github.com/user-attachments/assets/9e4498db-b789-4ae7-b129-1e257e607893" />
+<img width="1724" height="525" alt="newplot" src="https://github.com/user-attachments/assets/7c265969-913b-4a06-a4c0-3571fbf49486" />
 
 
 **Gráfico 2 (célula 6):** [Comparação de Streams (Mediana em Milhões): 2018 vs 2020 vs 2023]
